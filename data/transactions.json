@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-09",
+    "description": "Quos repellat quo.",
+    "amount": 4754,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 14754
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-12",
+    "description": "Numquam ut excepturi odio qui blanditiis.",
+    "amount": 5223,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 9531
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-22",
+    "description": "Eum quidem suscipit.",
+    "amount": 9411,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 18942
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-26",
+    "description": "Quaerat praesentium asperiores ut nam qui commodi nemo dolores eos.",
+    "amount": 9237,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 9705
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-27",
+    "description": "Omnis ea est aut error at qui suscipit quidem.",
+    "amount": 6458,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 3247
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-28",
+    "description": "Animi quidem voluptatem consequatur ea consequatur impedit.",
+    "amount": 1579,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 1668
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-01-30",
+    "description": "Officiis voluptas perspiciatis quia consequatur.",
+    "amount": 6152,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -4484
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-02-13",
+    "description": "A accusamus placeat cumque ipsum consequatur.",
+    "amount": 3335,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -7819
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-02-14",
+    "description": "Iure perspiciatis libero consequatur reprehenderit saepe.",
+    "amount": 1298,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -6521
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-02-22",
+    "description": "Labore ipsa culpa dolores dolore.",
+    "amount": 4251,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -10772
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-13",
+    "description": "Accusamus sint rerum.",
+    "amount": 8090,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2682
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-14",
+    "description": "Autem recusandae fugiat in optio sit odit dicta aut.",
+    "amount": 5793,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -8475
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-18",
+    "description": "Eos doloribus nihil consequatur ipsam laboriosam perspiciatis qui recusandae.",
+    "amount": 4920,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -3555
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-19",
+    "description": "Ab voluptatibus nostrum sunt.",
+    "amount": 7286,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -10841
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-20",
+    "description": "Eum fugit qui aut repudiandae sint.",
+    "amount": 2456,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8385
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-23",
+    "description": "Delectus qui sit ut omnis.",
+    "amount": 1093,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -9478
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-28",
+    "description": "Fuga praesentium animi aspernatur aut.",
+    "amount": 1956,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -7522
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-03-28",
+    "description": "Excepturi veritatis quae voluptatibus.",
+    "amount": 5557,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -1965
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-02",
+    "description": "Dolores distinctio provident nesciunt illum quod pariatur ad ad.",
+    "amount": 4575,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -6540
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-08",
+    "description": "Qui qui beatae blanditiis voluptas est laboriosam dolores.",
+    "amount": 779,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -5761
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-13",
+    "description": "Sit qui vero eos.",
+    "amount": 3008,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -8769
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-18",
+    "description": "Culpa adipisci omnis et labore ut.",
+    "amount": 1206,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -9975
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-19",
+    "description": "Excepturi incidunt sunt.",
+    "amount": 4957,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -14932
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-26",
+    "description": "Sint maiores minus.",
+    "amount": 8364,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -6568
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-30",
+    "description": "Harum est autem quas commodi dolorem quod suscipit.",
+    "amount": 1083,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -5485
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-04-30",
+    "description": "Eligendi odit illo numquam dignissimos perferendis et.",
+    "amount": 8741,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 3256
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-02",
+    "description": "Cumque omnis voluptatem ut nemo vel cum odit error et.",
+    "amount": 607,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 2649
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-04",
+    "description": "Ea est rerum dolorum.",
+    "amount": 5616,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 8265
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-05",
+    "description": "Eum accusantium iste.",
+    "amount": 6673,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 1592
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-11",
+    "description": "Sed voluptatem aperiam est aut accusamus quam.",
+    "amount": 8374,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -6782
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-22",
+    "description": "Est ea itaque ducimus voluptatum qui.",
+    "amount": 4237,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2545
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-24",
+    "description": "Laboriosam vitae rem sint quae et a voluptatem.",
+    "amount": 7119,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -9664
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-05-27",
+    "description": "Et ex nihil minima porro rerum voluptate at aut nam.",
+    "amount": 8576,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -1088
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-16",
+    "description": "Eaque est et vero molestias.",
+    "amount": 8556,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -9644
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-19",
+    "description": "Dolor non est.",
+    "amount": 8377,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -18021
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-20",
+    "description": "Vitae voluptatem voluptatem hic dolorum ut.",
+    "amount": 5344,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -12677
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-26",
+    "description": "Neque vitae voluptatibus quia aut placeat numquam cupiditate id.",
+    "amount": 7936,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -4741
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-30",
+    "description": "Quaerat illum beatae cumque.",
+    "amount": 5813,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -10554
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-30",
+    "description": "Nesciunt est minima labore.",
+    "amount": 600,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -11154
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-06-30",
+    "description": "Est in nostrum.",
+    "amount": 8523,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -19677
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-08",
+    "description": "Nihil et et fuga similique beatae occaecati.",
+    "amount": 324,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -19353
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-12",
+    "description": "Harum et non dolor aut aut et voluptas est ut.",
+    "amount": 6110,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -25463
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-17",
+    "description": "Maxime et repellendus iste quis consequatur.",
+    "amount": 4947,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -30410
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-18",
+    "description": "Aut vitae eveniet et voluptatem qui nemo dolores blanditiis.",
+    "amount": 596,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -29814
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-21",
+    "description": "Et voluptatem ipsum hic voluptas recusandae quidem quas.",
+    "amount": 6315,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -23499
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-23",
+    "description": "Ea in dolorem quia optio maxime et.",
+    "amount": 8407,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -31906
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-27",
+    "description": "Est quisquam eum cumque possimus iusto vitae reiciendis.",
+    "amount": 4660,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -36566
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-30",
+    "description": "Et ipsum doloribus.",
+    "amount": 2149,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -34417
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-07-31",
+    "description": "Sit rerum in.",
+    "amount": 6140,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -28277
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-01",
+    "description": "Praesentium perspiciatis magnam vero dolore perferendis sint asperiores.",
+    "amount": 350,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -27927
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-04",
+    "description": "Quia odio velit sit eius et expedita est.",
+    "amount": 1614,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -26313
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-05",
+    "description": "Autem in iusto minima consequatur voluptatem et reiciendis et maiores.",
+    "amount": 9910,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -36223
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-11",
+    "description": "Porro perferendis aut ratione consequuntur non ut.",
+    "amount": 6808,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -43031
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-11",
+    "description": "Quia et delectus.",
+    "amount": 1441,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -41590
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-12",
+    "description": "Et itaque ratione quisquam ut velit velit eveniet impedit est.",
+    "amount": 6410,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -48000
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-18",
+    "description": "Delectus porro enim non nihil.",
+    "amount": 4947,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -43053
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-20",
+    "description": "Officiis praesentium quam nobis adipisci corporis quia sunt et officia.",
+    "amount": 3745,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -39308
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-21",
+    "description": "Vero a facere velit.",
+    "amount": 8266,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -31042
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-26",
+    "description": "In eaque quia et dolor.",
+    "amount": 8417,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -39459
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-27",
+    "description": "Vitae ut quia.",
+    "amount": 7461,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -31998
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-28",
+    "description": "Magnam maxime provident a.",
+    "amount": 6936,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -38934
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-08-28",
+    "description": "Veniam et non dolores doloremque animi.",
+    "amount": 2945,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -35989
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-06",
+    "description": "Consequuntur ea rerum et suscipit consequatur accusantium vel dignissimos.",
+    "amount": 2184,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -38173
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-06",
+    "description": "Aliquid quo quia voluptatem ex dicta quia.",
+    "amount": 9132,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -47305
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-09",
+    "description": "Vero aut ex qui blanditiis odio.",
+    "amount": 1192,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -48497
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-13",
+    "description": "Suscipit corrupti sint reiciendis.",
+    "amount": 1494,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -47003
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-15",
+    "description": "Et aut autem expedita vel impedit id.",
+    "amount": 1706,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -45297
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-18",
+    "description": "Sunt et corrupti dolorum optio occaecati quibusdam omnis.",
+    "amount": 8205,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -53502
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-25",
+    "description": "Velit sed assumenda molestiae omnis sunt accusantium.",
+    "amount": 2211,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -51291
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-26",
+    "description": "Id aliquam nihil dolores neque aut in aut reiciendis.",
+    "amount": 6195,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -45096
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-09-27",
+    "description": "Soluta sit illum aliquam non.",
+    "amount": 9084,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -54180
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-05",
+    "description": "Laborum voluptatibus facere esse ullam perferendis.",
+    "amount": 377,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -53803
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-08",
+    "description": "Dicta in id fuga nostrum voluptas sunt et quis repudiandae.",
+    "amount": 7155,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -46648
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-12",
+    "description": "Quibusdam sunt sunt eum nihil assumenda voluptas expedita voluptates.",
+    "amount": 9874,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -56522
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-26",
+    "description": "Quod reprehenderit totam consequatur ipsa est quisquam nesciunt.",
+    "amount": 6340,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -50182
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-29",
+    "description": "Enim voluptatem explicabo deleniti.",
+    "amount": 1505,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -48677
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-10-29",
+    "description": "Dolor mollitia molestiae impedit ut sapiente voluptas esse explicabo.",
+    "amount": 1845,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -50522
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-08",
+    "description": "Possimus placeat facilis.",
+    "amount": 7133,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -43389
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-12",
+    "description": "Consequatur ea occaecati dolorum quis id in.",
+    "amount": 9157,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -52546
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-19",
+    "description": "Corrupti eius quis sint ipsam quia atque magnam.",
+    "amount": 2158,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -54704
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-22",
+    "description": "Possimus dolorum amet.",
+    "amount": 3048,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -57752
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-26",
+    "description": "Hic non aliquam consequatur eligendi quos quidem.",
+    "amount": 9581,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -67333
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-11-27",
+    "description": "Blanditiis est dolores illum nemo repudiandae odit.",
+    "amount": 8417,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -58916
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-12",
+    "description": "Aliquid dolore distinctio ea rerum iure quam et laborum consequatur.",
+    "amount": 3809,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -62725
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-12",
+    "description": "Id omnis commodi dolorem velit qui et molestiae quasi.",
+    "amount": 9399,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -53326
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-14",
+    "description": "Qui nesciunt et illum unde magni.",
+    "amount": 853,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -52473
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-16",
+    "description": "Impedit non rerum quos aspernatur.",
+    "amount": 8412,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -60885
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-19",
+    "description": "Enim ratione esse aut error nihil.",
+    "amount": 3633,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -64518
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-26",
+    "description": "Atque minima maxime iusto dicta rerum aut a quis esse.",
+    "amount": 5564,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -70082
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-26",
+    "description": "Natus et iste iusto inventore quo eligendi tempore.",
+    "amount": 4089,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -74171
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2024-12-28",
+    "description": "Tempore optio et nisi.",
+    "amount": 18,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -74189
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-06",
+    "description": "Reprehenderit ipsam id magnam cupiditate porro placeat deserunt.",
+    "amount": 3375,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -70814
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-12",
+    "description": "Ea veniam praesentium qui rerum nemo.",
+    "amount": 7504,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -63310
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-16",
+    "description": "Facilis est sit delectus eaque tenetur et illo quibusdam libero.",
+    "amount": 5080,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -58230
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-18",
+    "description": "Nam dolores aliquam quia possimus soluta quos quam harum et.",
+    "amount": 5903,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -52327
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-21",
+    "description": "Fuga nisi cupiditate dolorem nihil sint omnis.",
+    "amount": 7171,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -59498
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-24",
+    "description": "Tempora sit ad commodi sit officiis mollitia ipsa debitis.",
+    "amount": 5229,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -64727
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-24",
+    "description": "Eos sed temporibus vitae ut qui eos.",
+    "amount": 5989,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -70716
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-01-31",
+    "description": "Laudantium nesciunt non dignissimos temporibus.",
+    "amount": 8045,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -62671
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-02-01",
+    "description": "Quod fugit illo mollitia quasi asperiores exercitationem.",
+    "amount": 7412,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -70083
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-02-05",
+    "description": "Tempora autem aliquam quisquam est et quia culpa maiores qui.",
+    "amount": 73,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -70010
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-02-10",
+    "description": "Sint qui cumque itaque fugiat et vel laborum suscipit qui.",
+    "amount": 4696,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -74706
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-02-12",
+    "description": "Consectetur qui fugit quia porro dolorem odio.",
+    "amount": 7430,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -82136
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-02-18",
+    "description": "Consequuntur qui harum.",
+    "amount": 630,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -81506
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-05",
+    "description": "Voluptatem occaecati cupiditate eos.",
+    "amount": 7645,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -89151
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-13",
+    "description": "Aliquid dolor est fugit aut quod hic.",
+    "amount": 1667,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -90818
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-19",
+    "description": "Praesentium in aspernatur ut est accusamus.",
+    "amount": 1421,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -92239
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-20",
+    "description": "Sunt a itaque enim quo sapiente.",
+    "amount": 3646,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -88593
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-21",
+    "description": "Enim delectus ad eos rerum sit consequatur.",
+    "amount": 4008,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -84585
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-03-27",
+    "description": "Omnis nostrum voluptates rerum.",
+    "amount": 270,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -84315
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-14",
+    "description": "Accusamus et assumenda voluptatum molestiae.",
+    "amount": 5254,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -89569
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-17",
+    "description": "Velit praesentium et ipsam numquam.",
+    "amount": 8620,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -98189
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-19",
+    "description": "Repellendus doloremque ipsam dolor maiores laudantium quia aperiam.",
+    "amount": 7283,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -90906
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-23",
+    "description": "Dignissimos est omnis.",
+    "amount": 5824,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -96730
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-24",
+    "description": "Commodi dolor quo recusandae sed et error eius inventore libero.",
+    "amount": 5695,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -91035
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-26",
+    "description": "Dolores veniam et.",
+    "amount": 555,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -90480
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-04-26",
+    "description": "Non in fugiat accusamus modi quaerat quia nam ea molestiae.",
+    "amount": 9691,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -100171
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-06",
+    "description": "Consequatur rerum veniam ipsa et facere facilis.",
+    "amount": 2065,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -98106
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-08",
+    "description": "Ipsam aut porro tenetur vero quo et consequatur.",
+    "amount": 3493,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -101599
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-16",
+    "description": "A consectetur quasi minima aut ex cumque vitae sapiente.",
+    "amount": 5744,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -107343
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-16",
+    "description": "Quo ipsa quo est et facere.",
+    "amount": 8011,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -115354
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-17",
+    "description": "Ad ullam quia tempore qui est et.",
+    "amount": 6595,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -108759
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-20",
+    "description": "Consequuntur praesentium commodi adipisci eos.",
+    "amount": 7013,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -101746
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-05-27",
+    "description": "Odio quam nihil eveniet expedita qui quod deleniti enim.",
+    "amount": 4726,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -106472
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-03",
+    "description": "Provident nesciunt facilis ratione minima et iure.",
+    "amount": 5798,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -112270
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-04",
+    "description": "Odit veritatis possimus cumque amet qui non enim architecto.",
+    "amount": 4474,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -107796
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-07",
+    "description": "Voluptatum et numquam ut mollitia quas rerum velit eaque eos.",
+    "amount": 6588,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -101208
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-08",
+    "description": "Occaecati est eos est voluptatum voluptas error ut doloremque.",
+    "amount": 89,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -101297
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-08",
+    "description": "Qui quia repudiandae alias maiores cumque.",
+    "amount": 5813,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -107110
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-10",
+    "description": "Eaque iure perferendis asperiores qui.",
+    "amount": 9199,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -97911
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-11",
+    "description": "Vitae quaerat voluptatem facilis.",
+    "amount": 639,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -98550
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-06-15",
+    "description": "Natus enim fugiat totam et cumque molestiae.",
+    "amount": 2582,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -101132
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-07-07",
+    "description": "Quo cumque sunt fugit repellat ullam vel aspernatur illo tenetur.",
+    "amount": 2969,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -104101
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-07-08",
+    "description": "Iure tenetur repellat asperiores.",
+    "amount": 1938,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -106039
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-07-29",
+    "description": "Voluptas quis quibusdam sed illo sunt minus consequatur dicta.",
+    "amount": 4269,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -110308
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-07-30",
+    "description": "Tempore provident voluptatem repellat eveniet id cumque totam ut.",
+    "amount": 7541,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -102767
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-01",
+    "description": "Totam provident iure consectetur.",
+    "amount": 2840,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -105607
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-02",
+    "description": "Praesentium maxime quia aliquam eum commodi laboriosam molestias.",
+    "amount": 6969,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -98638
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-11",
+    "description": "Corrupti in omnis perspiciatis sed aut.",
+    "amount": 1173,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -97465
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-15",
+    "description": "Dolor vitae voluptate quibusdam officia est.",
+    "amount": 9206,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -106671
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-17",
+    "description": "Explicabo dicta officia corporis ut modi consequuntur quos et consectetur.",
+    "amount": 5669,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -101002
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-08-22",
+    "description": "Dolorem unde libero est quibusdam libero dolorem.",
+    "amount": 1330,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -99672
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-03",
+    "description": "Officiis sapiente fuga accusamus esse in.",
+    "amount": 4543,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -95129
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-03",
+    "description": "Deleniti ex sequi iure placeat et error officia consequuntur nihil.",
+    "amount": 4959,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -90170
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-12",
+    "description": "Officiis aut quos ex aut veritatis vel porro ut.",
+    "amount": 2042,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -92212
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-13",
+    "description": "Earum animi quia ratione facere provident.",
+    "amount": 2965,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -95177
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-23",
+    "description": "Dolorum iure quia autem soluta itaque sed in alias recusandae.",
+    "amount": 7538,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -102715
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-25",
+    "description": "Amet recusandae optio iusto.",
+    "amount": 6400,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -109115
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-26",
+    "description": "Accusamus voluptatem autem blanditiis nulla placeat quis vitae accusamus ab.",
+    "amount": 2135,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -111250
+  },
+  {
+    "id": "txn_1",
+    "userId": "user_1",
+    "date": "2025-09-30",
+    "description": "Sit delectus facilis ea non quod.",
+    "amount": 3264,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -107986
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-08",
+    "description": "Excepturi tempore repudiandae non sapiente nemo sit maiores a minima.",
+    "amount": 4977,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 14977
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-10",
+    "description": "Eligendi nisi et enim dolores ut ipsum laudantium in.",
+    "amount": 9973,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 24950
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-15",
+    "description": "Aut dicta voluptatem accusantium.",
+    "amount": 6861,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 31811
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-19",
+    "description": "Inventore molestiae perferendis officia ipsa ullam rerum.",
+    "amount": 9041,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 40852
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-22",
+    "description": "Sint vel doloremque adipisci eum ad cupiditate.",
+    "amount": 1613,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 39239
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-24",
+    "description": "Natus cupiditate rerum.",
+    "amount": 2354,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 41593
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-25",
+    "description": "Officiis quae dicta sed ullam ex voluptas.",
+    "amount": 3035,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 44628
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-25",
+    "description": "Quis et magni reiciendis quis aperiam quae ad neque atque.",
+    "amount": 3961,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 48589
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-01-31",
+    "description": "Impedit occaecati sit.",
+    "amount": 7944,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 40645
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-02",
+    "description": "Voluptatibus qui voluptatem minima aut eligendi.",
+    "amount": 7841,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 32804
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-04",
+    "description": "Fugiat autem non reiciendis quo velit asperiores.",
+    "amount": 770,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 32034
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-05",
+    "description": "Error omnis doloribus.",
+    "amount": 4178,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": 27856
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-06",
+    "description": "Voluptas est suscipit veritatis.",
+    "amount": 5645,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 33501
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-14",
+    "description": "Alias aut aperiam dolor.",
+    "amount": 2263,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 31238
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-02-25",
+    "description": "Cum dolores fugiat magnam rerum.",
+    "amount": 9357,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 40595
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-03",
+    "description": "Et optio est pariatur adipisci non.",
+    "amount": 4776,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 35819
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-04",
+    "description": "Modi natus in ad voluptatibus perferendis ex ratione.",
+    "amount": 9590,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 45409
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-08",
+    "description": "Aliquam dolores rerum debitis eos repudiandae.",
+    "amount": 7637,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 37772
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-11",
+    "description": "Rerum aliquam consequatur soluta porro.",
+    "amount": 7834,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 29938
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-12",
+    "description": "Quidem eum maiores labore tenetur ea incidunt.",
+    "amount": 9830,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 20108
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-19",
+    "description": "Qui dolor alias soluta ratione molestiae qui.",
+    "amount": 4675,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 15433
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-21",
+    "description": "Eum odit similique omnis culpa.",
+    "amount": 7246,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 8187
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-21",
+    "description": "Explicabo quo aliquam vel consequuntur.",
+    "amount": 555,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 7632
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-27",
+    "description": "Et reprehenderit ab aut accusantium accusamus omnis officia.",
+    "amount": 9620,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17252
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-03-29",
+    "description": "Et velit non temporibus ex repellendus dignissimos quae ad.",
+    "amount": 3391,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 13861
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-04-10",
+    "description": "Deserunt labore est.",
+    "amount": 8024,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 5837
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-04-13",
+    "description": "Quisquam id qui et non reiciendis enim recusandae.",
+    "amount": 6666,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -829
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-04-27",
+    "description": "Vero nesciunt ab inventore et aliquid sunt voluptatem sint.",
+    "amount": 6512,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 5683
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-04-27",
+    "description": "Corporis nihil amet itaque optio repellat.",
+    "amount": 6741,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 12424
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-04-29",
+    "description": "Molestias aut voluptatem aut dolorum tenetur unde et quas est.",
+    "amount": 1263,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 13687
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-05-11",
+    "description": "Repellendus exercitationem ducimus et.",
+    "amount": 525,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 14212
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-05-11",
+    "description": "Nisi velit qui ab totam non voluptatem voluptatem alias asperiores.",
+    "amount": 9066,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 23278
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-05-17",
+    "description": "Quod explicabo et sunt et culpa eos.",
+    "amount": 8697,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 14581
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-05-29",
+    "description": "Voluptas consequatur sit temporibus delectus accusantium accusantium.",
+    "amount": 1353,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 13228
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-03",
+    "description": "Repellat voluptatem commodi provident nihil ut voluptatem at eum.",
+    "amount": 4584,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17812
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-08",
+    "description": "Vel sint et eum laudantium iusto id et.",
+    "amount": 5172,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 12640
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-10",
+    "description": "Et tempore qui sunt minima totam quasi.",
+    "amount": 4749,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 7891
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-11",
+    "description": "Amet natus eius deleniti veniam minima aut porro.",
+    "amount": 9440,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -1549
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-11",
+    "description": "Impedit aut quia rerum.",
+    "amount": 4294,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -5843
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-17",
+    "description": "Dicta qui fugit voluptas tempore voluptate.",
+    "amount": 2949,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2894
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-19",
+    "description": "Error id nisi repellendus quod dolorem et pariatur optio repellat.",
+    "amount": 3147,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -6041
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-19",
+    "description": "Praesentium quos atque eius ipsam alias iste similique.",
+    "amount": 9092,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -15133
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-22",
+    "description": "Aut laudantium aut ea quibusdam voluptas optio illum ad.",
+    "amount": 5518,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -9615
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-23",
+    "description": "Omnis amet accusamus iusto quo fugit consequuntur asperiores optio atque.",
+    "amount": 9491,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -124
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-06-30",
+    "description": "Est perspiciatis veritatis rem ipsam est dolorem et cumque.",
+    "amount": 1068,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 944
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-03",
+    "description": "Voluptatem illum molestias exercitationem expedita et ad sit consequatur cumque.",
+    "amount": 2817,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 3761
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-07",
+    "description": "Quasi odit possimus et non.",
+    "amount": 5140,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 8901
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-07",
+    "description": "Aut quia id quis.",
+    "amount": 8099,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 802
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-09",
+    "description": "Voluptas modi temporibus nam enim consequatur ratione et aliquam.",
+    "amount": 5085,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -4283
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-10",
+    "description": "Sed voluptas doloribus et voluptatem non qui quasi.",
+    "amount": 1427,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2856
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-19",
+    "description": "Non quos veritatis ea.",
+    "amount": 53,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2803
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-20",
+    "description": "Incidunt et quibusdam est atque earum.",
+    "amount": 1620,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -1183
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-29",
+    "description": "Voluptatem ab quos eos quia quia id.",
+    "amount": 5069,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 3886
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-30",
+    "description": "Sed sequi ut qui rem facilis aut facilis.",
+    "amount": 7098,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -3212
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-07-31",
+    "description": "Vel qui odit quibusdam rerum.",
+    "amount": 6030,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -9242
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-03",
+    "description": "Repellendus natus optio veritatis.",
+    "amount": 1032,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -10274
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-05",
+    "description": "Quidem ad velit numquam.",
+    "amount": 5416,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -4858
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-08",
+    "description": "Consequuntur nihil repellat exercitationem dolor eos id.",
+    "amount": 4909,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -9767
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-17",
+    "description": "A libero possimus nesciunt amet saepe.",
+    "amount": 5140,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -14907
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-17",
+    "description": "Ea ut sint voluptas et eligendi distinctio maxime in.",
+    "amount": 3967,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -10940
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-08-26",
+    "description": "Beatae molestias molestiae tempora sunt reiciendis.",
+    "amount": 6294,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -4646
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-09-06",
+    "description": "Quas explicabo alias dicta ut ea.",
+    "amount": 1296,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -5942
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-09-11",
+    "description": "Qui eaque quae.",
+    "amount": 8888,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -14830
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-09-29",
+    "description": "Omnis ut quas consequuntur reprehenderit reiciendis voluptates deleniti.",
+    "amount": 1854,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -12976
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-02",
+    "description": "Ullam iste ut.",
+    "amount": 4525,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8451
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-04",
+    "description": "Provident error eum nesciunt assumenda.",
+    "amount": 14,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8437
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-05",
+    "description": "Qui sapiente praesentium.",
+    "amount": 5017,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -3420
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-13",
+    "description": "Vel accusamus ducimus.",
+    "amount": 8779,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -12199
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-14",
+    "description": "Laborum harum corporis ut eius et excepturi sapiente non.",
+    "amount": 8825,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -21024
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-15",
+    "description": "Sed exercitationem voluptatem asperiores occaecati quas et eligendi neque.",
+    "amount": 2925,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -23949
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-16",
+    "description": "Labore laborum a quis doloremque a minima.",
+    "amount": 9206,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -14743
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-17",
+    "description": "Et eveniet autem nihil dolorem.",
+    "amount": 4099,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -10644
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-18",
+    "description": "Quo quasi id ipsa.",
+    "amount": 9927,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -20571
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-25",
+    "description": "Cum excepturi est.",
+    "amount": 5898,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -14673
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-10-29",
+    "description": "Qui quia accusantium qui.",
+    "amount": 5828,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -20501
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-03",
+    "description": "Dolorem autem ducimus quo optio sed deserunt qui deserunt.",
+    "amount": 462,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -20039
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-04",
+    "description": "Qui quisquam dolores accusamus a aliquam.",
+    "amount": 3499,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -23538
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-05",
+    "description": "Adipisci minus iusto aut et fugit et.",
+    "amount": 329,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -23209
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-08",
+    "description": "Voluptate quisquam modi reiciendis iusto libero quia eum autem.",
+    "amount": 9590,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -13619
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-14",
+    "description": "Voluptatum aperiam nam qui ratione dolor autem unde neque.",
+    "amount": 8574,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -22193
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-18",
+    "description": "Soluta ea molestias est similique laboriosam.",
+    "amount": 4689,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -17504
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-11-22",
+    "description": "Qui consequatur illo ut cumque libero voluptatem.",
+    "amount": 9705,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -7799
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-08",
+    "description": "Eum porro repudiandae quis nemo sunt eius consequatur.",
+    "amount": 2407,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -5392
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-09",
+    "description": "Natus et maxime beatae eum ut et voluptatum earum consequatur.",
+    "amount": 3832,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -9224
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-09",
+    "description": "Provident possimus omnis quis.",
+    "amount": 3622,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -12846
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-16",
+    "description": "Explicabo qui quisquam est dolorum.",
+    "amount": 2147,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -10699
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-19",
+    "description": "Rerum dicta laboriosam non consequatur laboriosam qui.",
+    "amount": 3302,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -7397
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-23",
+    "description": "Veritatis quidem aut facilis assumenda eos consequatur.",
+    "amount": 6236,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -13633
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-24",
+    "description": "Iusto odio dignissimos aut sed aut eos aliquam voluptatum qui.",
+    "amount": 7341,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -6292
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2024-12-31",
+    "description": "Nihil itaque ipsa dolor et sit tenetur praesentium.",
+    "amount": 1000,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -7292
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-06",
+    "description": "Dolor sapiente ipsum dolorem pariatur omnis nihil consequatur alias.",
+    "amount": 191,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -7483
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-06",
+    "description": "Velit a deleniti cum dicta ut provident suscipit at.",
+    "amount": 3502,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -10985
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-09",
+    "description": "Magni et similique est commodi.",
+    "amount": 4575,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -6410
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-11",
+    "description": "Consequuntur doloremque autem nostrum dolor.",
+    "amount": 2620,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -9030
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-13",
+    "description": "Fugit sunt hic aperiam ipsam corporis.",
+    "amount": 1748,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -10778
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-17",
+    "description": "Aliquam hic officiis.",
+    "amount": 8910,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -19688
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-01-30",
+    "description": "Numquam quo aut animi quo sed.",
+    "amount": 5938,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -13750
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-04",
+    "description": "Quis quos aut consequatur qui ut esse hic voluptas voluptatem.",
+    "amount": 3566,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -17316
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-14",
+    "description": "Vel illo a illo corporis et numquam voluptate aliquid.",
+    "amount": 509,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -16807
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-17",
+    "description": "Omnis illo hic iusto et amet a error est.",
+    "amount": 2479,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -19286
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-18",
+    "description": "Molestiae sapiente aliquam et similique id.",
+    "amount": 5092,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -24378
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-18",
+    "description": "Ea rerum sequi.",
+    "amount": 8080,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -16298
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-21",
+    "description": "Maxime dicta dolorem voluptatem aperiam vel.",
+    "amount": 8258,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8040
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-23",
+    "description": "Sit qui dolor dolorum perferendis.",
+    "amount": 5419,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -2621
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-25",
+    "description": "Dolore ea et velit.",
+    "amount": 2873,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -5494
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-02-28",
+    "description": "Voluptatum aut animi architecto rerum.",
+    "amount": 8885,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 3391
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-03-07",
+    "description": "Facilis nesciunt sed tenetur hic itaque.",
+    "amount": 1288,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 4679
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-03-11",
+    "description": "Ut adipisci ut animi quo eum.",
+    "amount": 2394,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 7073
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-04",
+    "description": "Praesentium at necessitatibus ipsa necessitatibus molestiae veniam et.",
+    "amount": 9792,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 16865
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-04",
+    "description": "Corporis quia nihil culpa rem quam illum sapiente.",
+    "amount": 4010,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 12855
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-12",
+    "description": "Consequuntur qui quod voluptas.",
+    "amount": 7280,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 5575
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-18",
+    "description": "Et pariatur aliquam excepturi nihil fuga inventore porro laboriosam.",
+    "amount": 3829,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 9404
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-18",
+    "description": "Ut neque ut et.",
+    "amount": 7146,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 2258
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-04-19",
+    "description": "Explicabo omnis vel porro tempore officiis sed.",
+    "amount": 8400,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -6142
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-05",
+    "description": "Earum facilis eos aut ratione in officiis.",
+    "amount": 8633,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -14775
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-11",
+    "description": "Tenetur est iusto nisi iste commodi.",
+    "amount": 3535,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -18310
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-14",
+    "description": "Enim doloribus cupiditate in ea aut exercitationem.",
+    "amount": 6575,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -11735
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-16",
+    "description": "Dolores dicta doloribus quo expedita nihil et officiis aperiam.",
+    "amount": 5372,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -17107
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-21",
+    "description": "Et dolores aliquam alias possimus mollitia aperiam.",
+    "amount": 1184,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -18291
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-22",
+    "description": "Dicta nihil corrupti et qui voluptatum molestiae.",
+    "amount": 7716,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -26007
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-24",
+    "description": "Ratione voluptas libero labore maiores ullam enim dolore.",
+    "amount": 2290,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -23717
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-30",
+    "description": "Natus officiis amet dolorem iure nesciunt est.",
+    "amount": 717,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -24434
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-31",
+    "description": "Ea ut aut blanditiis et voluptates consequatur.",
+    "amount": 5871,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -30305
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-05-31",
+    "description": "Amet ducimus et facilis dolor necessitatibus voluptatem.",
+    "amount": 3471,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -33776
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-03",
+    "description": "Excepturi temporibus dolores explicabo harum qui vel nam sit.",
+    "amount": 6850,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -26926
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-13",
+    "description": "Inventore id quasi facilis suscipit laborum illum quidem quo quia.",
+    "amount": 5382,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -32308
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-14",
+    "description": "Porro consequuntur sed totam itaque omnis delectus.",
+    "amount": 5909,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -38217
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-14",
+    "description": "Adipisci architecto illo laborum quia consequatur aut sit.",
+    "amount": 1988,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -40205
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-18",
+    "description": "Quaerat distinctio expedita laudantium incidunt.",
+    "amount": 9177,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -31028
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-06-22",
+    "description": "Aliquam omnis veniam molestias aut.",
+    "amount": 8381,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -22647
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-07-04",
+    "description": "Aut assumenda minus eum qui molestiae.",
+    "amount": 1514,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -24161
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-07-14",
+    "description": "Aut assumenda et et aliquid.",
+    "amount": 7135,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -31296
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-07-22",
+    "description": "Dicta sunt ut.",
+    "amount": 63,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -31233
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-07-22",
+    "description": "Aut aut vel earum sit voluptatem.",
+    "amount": 4608,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -26625
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-07-31",
+    "description": "Ullam id odio qui eligendi.",
+    "amount": 3027,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -29652
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-04",
+    "description": "Doloribus quo illo quasi totam.",
+    "amount": 3064,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -32716
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-13",
+    "description": "Laudantium consequuntur voluptatibus nihil excepturi odio fuga.",
+    "amount": 3467,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -29249
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-17",
+    "description": "Aut et enim qui tempore quam animi ipsum.",
+    "amount": 4870,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -24379
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-20",
+    "description": "Odit ut alias sunt ut a asperiores.",
+    "amount": 7357,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -17022
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-21",
+    "description": "Aut amet ipsam aut.",
+    "amount": 1960,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -15062
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-29",
+    "description": "Quasi est ea quis suscipit amet qui tempora quis.",
+    "amount": 7099,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -22161
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-29",
+    "description": "Iusto mollitia perspiciatis.",
+    "amount": 382,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -21779
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-30",
+    "description": "Debitis debitis provident mollitia doloribus distinctio aut praesentium aut doloribus.",
+    "amount": 1002,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -20777
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-31",
+    "description": "Quia expedita enim at quod nesciunt id.",
+    "amount": 5497,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -26274
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-08-31",
+    "description": "Rerum veritatis et cupiditate quia.",
+    "amount": 5059,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -21215
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-09-21",
+    "description": "Reiciendis nesciunt ullam perferendis ratione.",
+    "amount": 8896,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -30111
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-09-21",
+    "description": "Ut ipsa dolor assumenda in corrupti error laboriosam similique eveniet.",
+    "amount": 5374,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -24737
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-09-25",
+    "description": "Dolorem iste est necessitatibus et aut.",
+    "amount": 979,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -23758
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-09-28",
+    "description": "Rerum architecto nobis quasi ipsam omnis impedit.",
+    "amount": 3838,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -27596
+  },
+  {
+    "id": "txn_151",
+    "userId": "user_2",
+    "date": "2025-10-05",
+    "description": "Quia saepe quia id soluta minus.",
+    "amount": 5198,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -22398
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-01",
+    "description": "Iure aut voluptate.",
+    "amount": 5621,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 4379
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-04",
+    "description": "Eos illo et optio eum voluptatem repellat.",
+    "amount": 5625,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -1246
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-15",
+    "description": "Beatae quibusdam et rerum.",
+    "amount": 9070,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 7824
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-19",
+    "description": "Dignissimos qui voluptatum omnis dignissimos temporibus.",
+    "amount": 9454,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17278
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-21",
+    "description": "Nemo cupiditate voluptatibus sequi hic qui ea mollitia tenetur.",
+    "amount": 9304,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": 7974
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-23",
+    "description": "Dolores ut temporibus hic suscipit est harum eum.",
+    "amount": 9742,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17716
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-25",
+    "description": "Commodi qui quasi ut officia reprehenderit porro occaecati quidem in.",
+    "amount": 9233,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 8483
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-01-31",
+    "description": "Eius officiis itaque.",
+    "amount": 9128,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -645
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-05",
+    "description": "Asperiores perferendis qui dolor sed non voluptate voluptas sed qui.",
+    "amount": 4672,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -5317
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-08",
+    "description": "Quod placeat maiores eius expedita facilis non neque.",
+    "amount": 1831,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -3486
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-16",
+    "description": "Error eius nesciunt mollitia quisquam veritatis eligendi.",
+    "amount": 40,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -3526
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-18",
+    "description": "Architecto ut quia qui et qui.",
+    "amount": 8727,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -12253
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-22",
+    "description": "Iste repellendus similique vero sit a sed dolorum.",
+    "amount": 45,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -12298
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-24",
+    "description": "Quo nihil modi quo temporibus doloremque eum incidunt ipsa aut.",
+    "amount": 9491,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -21789
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-02-24",
+    "description": "Dolores porro laboriosam numquam incidunt possimus laboriosam.",
+    "amount": 3957,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -25746
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-01",
+    "description": "Autem commodi dolorum vitae aliquid.",
+    "amount": 6258,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -19488
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-10",
+    "description": "Non ex dolor vel quam.",
+    "amount": 4423,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": -23911
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-14",
+    "description": "Aut voluptatibus debitis dolor quod nihil repudiandae veniam necessitatibus quis.",
+    "amount": 7430,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -31341
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-17",
+    "description": "Non dolore soluta molestiae.",
+    "amount": 2385,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -33726
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-20",
+    "description": "Non ab aliquam.",
+    "amount": 9141,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": -42867
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-21",
+    "description": "Et est voluptatem.",
+    "amount": 5692,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -48559
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-29",
+    "description": "Perferendis est sint dignissimos molestiae iusto qui est.",
+    "amount": 6759,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -55318
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-31",
+    "description": "Ipsam rerum ullam exercitationem est quia.",
+    "amount": 47,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -55271
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-03-31",
+    "description": "Unde labore optio culpa est doloremque sed assumenda.",
+    "amount": 8808,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -64079
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-04-01",
+    "description": "Sint sit nesciunt nihil dolore aut quibusdam qui.",
+    "amount": 6248,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -57831
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-04-12",
+    "description": "Unde ex non cum.",
+    "amount": 1946,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -55885
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-04-18",
+    "description": "Veritatis voluptatem et iusto sit.",
+    "amount": 3505,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -59390
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-04-26",
+    "description": "Vel nulla in id corporis voluptas non deleniti rerum sed.",
+    "amount": 7050,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -52340
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-05-01",
+    "description": "Nisi nulla placeat doloremque odit et nulla fuga quod distinctio.",
+    "amount": 3300,
+    "type": "Debit",
+    "category": "Food",
+    "balance": -55640
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-05-24",
+    "description": "Non recusandae aliquam dignissimos laboriosam voluptas quis eius.",
+    "amount": 5917,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": -61557
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-05-29",
+    "description": "Pariatur asperiores illo rerum voluptatum voluptates sed ipsa eum.",
+    "amount": 1917,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -63474
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-05-29",
+    "description": "Assumenda totam sit.",
+    "amount": 9450,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -54024
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-08",
+    "description": "Tenetur quia aut laboriosam quibusdam dolores suscipit perferendis mollitia.",
+    "amount": 9581,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -44443
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-08",
+    "description": "Aut sed vel repudiandae fugit quo debitis ut.",
+    "amount": 2666,
+    "type": "Debit",
+    "category": "Others",
+    "balance": -47109
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-16",
+    "description": "Ut et eligendi sit fugit molestiae repellendus.",
+    "amount": 9345,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -37764
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-17",
+    "description": "Dolores dolores sed quos cumque expedita ex error est maiores.",
+    "amount": 6833,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -30931
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-20",
+    "description": "Aliquid aut tempore velit cum corporis.",
+    "amount": 5570,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -25361
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-21",
+    "description": "Magnam nisi ducimus.",
+    "amount": 3769,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -21592
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-22",
+    "description": "Nihil laudantium quis distinctio aspernatur quae et et assumenda.",
+    "amount": 1444,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -23036
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-06-27",
+    "description": "Cumque recusandae pariatur sed et quae vero qui.",
+    "amount": 4583,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -18453
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-04",
+    "description": "Asperiores nobis voluptatum.",
+    "amount": 9863,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8590
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-06",
+    "description": "Nulla necessitatibus quae possimus itaque maxime consequatur.",
+    "amount": 377,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -8213
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-12",
+    "description": "Quia unde magni ab.",
+    "amount": 3982,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": -12195
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-14",
+    "description": "Explicabo est saepe.",
+    "amount": 4924,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": -17119
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-27",
+    "description": "Quo voluptatem et eveniet.",
+    "amount": 608,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -16511
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-27",
+    "description": "Temporibus quia aut molestiae.",
+    "amount": 9449,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -7062
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-28",
+    "description": "Animi aperiam sed et nostrum aspernatur quo reiciendis.",
+    "amount": 1756,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": -5306
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-29",
+    "description": "Reprehenderit perspiciatis vel saepe laborum ab ut est exercitationem voluptate.",
+    "amount": 6355,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 1049
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-29",
+    "description": "Optio impedit est fuga.",
+    "amount": 9513,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 10562
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-07-29",
+    "description": "Quas a qui.",
+    "amount": 1412,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 9150
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-08-04",
+    "description": "Magni porro quisquam ut maxime.",
+    "amount": 7275,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 16425
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-08-17",
+    "description": "Ducimus pariatur mollitia rem corrupti assumenda.",
+    "amount": 8259,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 24684
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-08-31",
+    "description": "Expedita amet beatae rerum totam iusto.",
+    "amount": 9474,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 15210
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-01",
+    "description": "Eaque voluptas non neque aliquid.",
+    "amount": 2123,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 13087
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-05",
+    "description": "Id est est sequi est cumque.",
+    "amount": 4864,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 8223
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-14",
+    "description": "Minus occaecati minus ratione.",
+    "amount": 3626,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 11849
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-15",
+    "description": "Tempore laboriosam adipisci quas voluptatum dolores aut eligendi.",
+    "amount": 5751,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17600
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-16",
+    "description": "Molestias pariatur dolores veritatis sequi totam.",
+    "amount": 7366,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 10234
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-17",
+    "description": "Aut voluptatibus perferendis.",
+    "amount": 2743,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 7491
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-20",
+    "description": "Molestias ut necessitatibus rerum laborum ipsum qui quo et.",
+    "amount": 1525,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 9016
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-09-24",
+    "description": "Aliquid qui explicabo omnis et sequi mollitia et.",
+    "amount": 7215,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 16231
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-02",
+    "description": "Reprehenderit quia culpa.",
+    "amount": 1637,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 17868
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-08",
+    "description": "Dolores veniam officiis eum velit magnam aut omnis.",
+    "amount": 6929,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 24797
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-11",
+    "description": "Quaerat laudantium animi id repellendus rem non sit.",
+    "amount": 8177,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 32974
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-13",
+    "description": "Est nisi molestiae animi et culpa rerum cum.",
+    "amount": 6001,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 26973
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-20",
+    "description": "Officiis quos laborum cumque sint nisi veniam.",
+    "amount": 3365,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 30338
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-10-23",
+    "description": "Nobis quam totam et.",
+    "amount": 957,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 29381
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-11-07",
+    "description": "Sit neque assumenda amet doloremque quo sed error rerum numquam.",
+    "amount": 8942,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 38323
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-11-26",
+    "description": "Ea dolor ut unde cumque maiores soluta voluptatem.",
+    "amount": 3823,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 42146
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-11-27",
+    "description": "Veniam blanditiis vero qui debitis quidem qui beatae consectetur.",
+    "amount": 6313,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 48459
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-09",
+    "description": "Ut rerum quis doloribus modi.",
+    "amount": 9583,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 38876
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-13",
+    "description": "Commodi consequatur qui.",
+    "amount": 9554,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 48430
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-15",
+    "description": "Aut quis nisi sit aperiam.",
+    "amount": 4072,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 44358
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-18",
+    "description": "Unde rerum aut.",
+    "amount": 7588,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 36770
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-20",
+    "description": "Sunt in et corrupti ducimus voluptates consequatur vero temporibus quae.",
+    "amount": 9691,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 27079
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-24",
+    "description": "Aut voluptas iusto.",
+    "amount": 3965,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 31044
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2024-12-30",
+    "description": "Unde qui commodi vel ducimus quos.",
+    "amount": 6004,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 37048
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-05",
+    "description": "Asperiores sequi officia voluptatem et magnam at odio aut fugiat.",
+    "amount": 6320,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 30728
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-07",
+    "description": "Nobis commodi vero temporibus officiis ad maiores corrupti sit.",
+    "amount": 5275,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 36003
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-08",
+    "description": "Nesciunt deleniti vel modi qui deleniti aut modi provident.",
+    "amount": 8762,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 44765
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-13",
+    "description": "Error minus blanditiis.",
+    "amount": 2878,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 41887
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-17",
+    "description": "Illum non dolores et accusantium quidem rerum quae.",
+    "amount": 7807,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 34080
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-01-18",
+    "description": "Saepe qui ullam perferendis sint animi velit adipisci.",
+    "amount": 1260,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 35340
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-02",
+    "description": "Minus iste quos qui.",
+    "amount": 2246,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 37586
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-12",
+    "description": "Iste doloremque nam natus sed dolores.",
+    "amount": 1725,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 39311
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-12",
+    "description": "Autem quis qui vel occaecati aut nobis ex sint sed.",
+    "amount": 2497,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 36814
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-14",
+    "description": "Asperiores sunt aliquam.",
+    "amount": 4568,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 32246
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-14",
+    "description": "Fuga natus ut minima ab perferendis enim.",
+    "amount": 3193,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 35439
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-18",
+    "description": "Voluptatem rerum porro et incidunt consectetur quidem quas quia repudiandae.",
+    "amount": 254,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 35693
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-02-21",
+    "description": "Et rerum sapiente libero voluptas quis pariatur facere.",
+    "amount": 7241,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 28452
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-03-07",
+    "description": "Enim quasi quisquam voluptatum.",
+    "amount": 4943,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 33395
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-03-20",
+    "description": "Corporis ipsa deleniti voluptatem facere.",
+    "amount": 3485,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 29910
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-03-31",
+    "description": "Eum deserunt iure recusandae.",
+    "amount": 3499,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 33409
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-10",
+    "description": "Vel qui et labore autem impedit.",
+    "amount": 7933,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 41342
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-15",
+    "description": "Deleniti iusto minus temporibus minima quos.",
+    "amount": 7408,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 48750
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-16",
+    "description": "Exercitationem quia autem quia.",
+    "amount": 4300,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 44450
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-18",
+    "description": "Occaecati ut architecto minima omnis quae dicta.",
+    "amount": 2953,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 41497
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-28",
+    "description": "Delectus quos ad quia perferendis dolores veritatis quidem.",
+    "amount": 2864,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 44361
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-04-29",
+    "description": "Et qui quisquam labore ab sint ut consequuntur.",
+    "amount": 9982,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 34379
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-05",
+    "description": "Est non blanditiis voluptas.",
+    "amount": 8255,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 42634
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-08",
+    "description": "Hic recusandae qui blanditiis labore ipsum.",
+    "amount": 5447,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 37187
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-09",
+    "description": "Itaque reiciendis omnis eaque aliquam at ut ut et.",
+    "amount": 664,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 36523
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-13",
+    "description": "Quo rerum sint maxime magni a praesentium repellat rem.",
+    "amount": 3201,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 39724
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-14",
+    "description": "Qui minus cumque eos non.",
+    "amount": 8089,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 47813
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-15",
+    "description": "Repudiandae distinctio ut.",
+    "amount": 2731,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 50544
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-16",
+    "description": "Laborum iusto corporis veniam vel et.",
+    "amount": 1364,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 51908
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-17",
+    "description": "Accusamus hic facere tempora voluptate et excepturi.",
+    "amount": 5349,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 46559
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-17",
+    "description": "Cupiditate iure assumenda officiis magnam omnis aut dolorem quo ipsum.",
+    "amount": 4388,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 42171
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-22",
+    "description": "Temporibus quis corporis.",
+    "amount": 6991,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 49162
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-23",
+    "description": "In qui est aliquid et harum.",
+    "amount": 5032,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 54194
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-23",
+    "description": "Excepturi voluptates consequatur.",
+    "amount": 318,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 54512
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-05-26",
+    "description": "Exercitationem adipisci deleniti culpa omnis commodi.",
+    "amount": 7544,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 62056
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-01",
+    "description": "Fugiat aut consequatur sed aspernatur temporibus ut impedit eos.",
+    "amount": 4741,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 57315
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-09",
+    "description": "Vitae nesciunt repudiandae sint quo rerum dolor qui soluta corporis.",
+    "amount": 4374,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 61689
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-11",
+    "description": "Maxime sapiente ratione eius sed saepe nostrum.",
+    "amount": 7171,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 68860
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-12",
+    "description": "Repudiandae et nam dolorem.",
+    "amount": 6177,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 75037
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-18",
+    "description": "Voluptatem reprehenderit et totam ratione et eum sunt.",
+    "amount": 6942,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": 68095
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-19",
+    "description": "Rerum minima deleniti doloremque porro deserunt aut.",
+    "amount": 2612,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 70707
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-22",
+    "description": "Id eum debitis quos praesentium repudiandae voluptates nihil necessitatibus.",
+    "amount": 8004,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": 62703
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-24",
+    "description": "Aliquam cumque velit fugit officiis voluptatem aut.",
+    "amount": 1885,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 60818
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-28",
+    "description": "Incidunt incidunt omnis ad voluptatem.",
+    "amount": 5552,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 66370
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-28",
+    "description": "Rerum inventore autem a nulla saepe ut.",
+    "amount": 3054,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 63316
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-06-29",
+    "description": "Ipsam quia saepe amet ratione qui dignissimos.",
+    "amount": 378,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 62938
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-04",
+    "description": "Quis rerum totam est eos.",
+    "amount": 3405,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 66343
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-06",
+    "description": "Ut qui quibusdam vero qui quaerat fugiat.",
+    "amount": 9711,
+    "type": "Debit",
+    "category": "Travel",
+    "balance": 56632
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-13",
+    "description": "Sapiente saepe ipsam consequatur.",
+    "amount": 2344,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 54288
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-14",
+    "description": "Sed soluta labore.",
+    "amount": 5180,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 49108
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-17",
+    "description": "Voluptatem quae vel ea eveniet veniam ut necessitatibus mollitia.",
+    "amount": 8001,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 41107
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-20",
+    "description": "Ad quo nobis ipsum.",
+    "amount": 7745,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 48852
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-24",
+    "description": "Commodi vel occaecati deserunt cum.",
+    "amount": 2720,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 51572
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-25",
+    "description": "Vitae iste laudantium.",
+    "amount": 5181,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 56753
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-07-31",
+    "description": "Dolor eius eaque quo.",
+    "amount": 612,
+    "type": "Debit",
+    "category": "Utilities",
+    "balance": 56141
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-08-07",
+    "description": "Aut natus dolorem dolor est reprehenderit.",
+    "amount": 2593,
+    "type": "Debit",
+    "category": "Others",
+    "balance": 53548
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-08-15",
+    "description": "Qui consequuntur explicabo aut.",
+    "amount": 9020,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 62568
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-08-16",
+    "description": "Inventore quo dolores veniam.",
+    "amount": 4545,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 58023
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-08-20",
+    "description": "Delectus aut distinctio rerum ut cum rerum libero voluptatum odio.",
+    "amount": 4095,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 62118
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-08-30",
+    "description": "Nesciunt voluptatem cupiditate.",
+    "amount": 4668,
+    "type": "Debit",
+    "category": "Entertainment",
+    "balance": 57450
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-02",
+    "description": "Ipsa optio assumenda veniam iusto ut vel expedita eos.",
+    "amount": 2072,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 55378
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-04",
+    "description": "Sit aut laboriosam earum.",
+    "amount": 1884,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 57262
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-05",
+    "description": "Quia qui soluta consequatur quis ut.",
+    "amount": 9571,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 66833
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-09",
+    "description": "Nam praesentium provident itaque aut autem.",
+    "amount": 8164,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 58669
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-10",
+    "description": "Natus totam nisi necessitatibus odit neque.",
+    "amount": 8205,
+    "type": "Debit",
+    "category": "Rent",
+    "balance": 50464
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-18",
+    "description": "Non adipisci consequatur qui mollitia dolores labore sed non aut.",
+    "amount": 9373,
+    "type": "Debit",
+    "category": "Shopping",
+    "balance": 41091
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-21",
+    "description": "Quia sequi et ipsum exercitationem ad in.",
+    "amount": 8533,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 49624
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-23",
+    "description": "Minus officia eos et officiis nisi qui error omnis mollitia.",
+    "amount": 5955,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 55579
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-25",
+    "description": "Dolores vero iure maxime eaque.",
+    "amount": 9552,
+    "type": "Debit",
+    "category": "Food",
+    "balance": 46027
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-28",
+    "description": "Consequuntur perspiciatis consequatur qui.",
+    "amount": 8067,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 54094
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-28",
+    "description": "Doloremque voluptatibus ratione corporis voluptas quas excepturi excepturi sed ipsa.",
+    "amount": 370,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 54464
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-09-28",
+    "description": "Iure quaerat totam omnis quaerat.",
+    "amount": 6074,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 60538
+  },
+  {
+    "id": "txn_301",
+    "userId": "user_3",
+    "date": "2025-10-04",
+    "description": "Id fugit dolores optio nulla consequatur omnis.",
+    "amount": 6115,
+    "type": "Credit",
+    "category": "Salary",
+    "balance": 66653
+  }
+]
